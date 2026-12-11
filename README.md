@@ -28,7 +28,7 @@
 
 1. **التسجيل:** ميكروفون فوق صوتي يلتقط أصوات الشتلة، مع حساس لقياس رطوبة التربة.
 2. **المعالجة:** تنقية الإشارة الصوتية واستخراج خصائصها.
-3. **التصنيف:** نموذج تعلّم آلة يصنّف حالة الشتلة (مرتوية / مراقبة / إجهاد مائي).
+3. **التصنيف:** نموذج تعلّم آلة يصنّف حالة الشتلة إلى ثلاث حالات: مرتوية (Well-watered) / تحت المراقبة (Watch) / إجهاد مائي (Water-stressed).
 4. **التنبيه:** لوحة تحكم تعرض حالة كل شتلة وتنبّه عند حاجتها للري فقط.
 
 ## 🧪 منهجية جمع البيانات
@@ -41,6 +41,8 @@
 | المجموعة التجريبية | يُوقف ريّها تدريجيًا |
 
 تُسجَّل أصوات الشتلات بميكروفون فوق صوتي مع قياس رطوبة التربة، ثم تُدرَّب النماذج وتُقارَن نتائجها بالبيانات المفتوحة للدراسة الأصلية.
+
+> 📁 **ملاحظة عن البيانات:** لن تُرفع التسجيلات الصوتية على GitHub بسبب حجمها الكبير، وستُحفظ على Google Drive ويُضاف رابطها هنا عند بدء جمع البيانات.
 
 ## 🖥️ النموذج الأولي (تصميم رقمي)
 
@@ -96,6 +98,6 @@ Khait, I., Lewin-Epstein, O., Sharon, R., et al. (2023). *Sounds emitted by plan
 
 ## English Summary
 
-**Seedling's Moan** is an AI system that detects thirst in seedlings from the ultrasonic sounds they emit, before visible wilting appears. Building on Khait et al. (Cell, 2023), which studied tomato and tobacco, the project applies the approach for the first time to native Saudi afforestation species (Sidr, Samar, Ghaf). The team collects its own data through a controlled experiment (regularly watered control group vs. a gradually water-stressed treatment group), records ultrasonic sounds alongside soil moisture, and trains models to classify each seedling's water status. The goal is to irrigate only when needed, improving seedling survival and reducing water use.
+**Seedling's Moan** is an AI system that detects thirst in seedlings from the ultrasonic sounds they emit, before visible wilting appears. Building on Khait et al. (Cell, 2023), which studied tomato and tobacco, the project applies the approach for the first time to native Saudi afforestation species (Sidr, Samar, Ghaf). The team collects its own data through a controlled experiment (regularly watered control group vs. a gradually water-stressed treatment group), records ultrasonic sounds alongside soil moisture, and trains models to classify each seedling into one of three states: well-watered, watch, or water-stressed. Audio recordings are kept on Google Drive rather than GitHub because of their size. The goal is to irrigate only when needed, improving seedling survival and reducing water use.
 
 Graduation project, B.Sc. Computer Science, AlMaarefa University (2026). Participating in the University Innovation Challenge 2026.
