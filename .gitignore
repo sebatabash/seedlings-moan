@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Audio recordings and raw data (stored on Google Drive, not GitHub)
+*.wav
+*.flac
+data/raw/
+
+# Trained models
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Database files
+*.db
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
